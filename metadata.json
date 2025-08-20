@@ -1,0 +1,5 @@
+{
+  "name": "Student Social Media Insights Dashboard",
+  "description": "An interactive dashboard, similar to Power BI, analyzing the correlation between students' social media usage and their sleep patterns, academic performance, mental health, and relationship dynamics.",
+  "requestFramePermissions": []
+}
